@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta charset="utf-8">
+        <title>Circle</title>
+    </head>
+    <body>
+        <script>
+            let circle = function(radius){
+                this.radius = radius;
+                this.getRadius = function(){
+                    return radius;
+                }
+                this.getArea = function(){
+                    return Math.PI * radius * radius;
+                }
+            }
+            let newCircle = new circle(2);
+            let radius = newCircle.getRadius();
+            let area = newCircle.getArea();
+            console.log("Radius: " + radius + " Area: " + area);
+
+            let newCircle1 = new circle(10);
+            let radius1 = newCircle1.getRadius();
+            let area1 = newCircle1.getArea();
+            console.log("Radius: " + radius1 + " Area: " + area1);
+        </script>
+    </body>
+</html>
